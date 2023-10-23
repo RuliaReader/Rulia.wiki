@@ -1,8 +1,16 @@
-## Background
+# Background
 
 Some people suggest me to embed a plugin system in Rulia, which is like what Tachiyomi does.
 
 Since all plugins for Tachiyomi are targetted for the Android devices and written in Kotlin, Rulia cannot bring them in, so I have to design a new plugin format from scratch.
+
+# Using plugins
+
+You can download the plugin files (.zip) and install them through Rulia app. Just click few times and you are ready to go.
+
+But every single plugin has its own design. Maybe you have to ask plugin authors for help.
+
+# Building plugins
 
 ## Design
 
