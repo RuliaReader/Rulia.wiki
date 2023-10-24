@@ -200,7 +200,9 @@ Then distribute the zip to users. Done.
 
 ## Typings
 
-I would like to provide a TypeScript definition file for you to make the development process easier. Most editors can recogonize it and give you hint when coding. A file named `rulia.d.ts` has been placed in the plugin projects under `plugins` directory. Just check it out.
+I would like to provide a npm package named `@rulia/types` for you to make the developing process easier. It provides the type definition of Rulia's built-in functions for the Rulia plugins. Most editors can recogonize it and give you hint when coding.
+
+Check out this package [right here](https://github.com/RuliaReader/package.types).
 
 > If you don't know what it is, just ignore it. Sorry for the inconvenience.
 
