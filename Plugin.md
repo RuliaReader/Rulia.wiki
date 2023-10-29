@@ -108,8 +108,8 @@ async function getMangaData (dataPageUrl: string) {
  */
 async function getChapterImageList (chapterUrl: string) {
   const result = [
-    'https://some-manga.com/01.jpg',
-    'https://some-manga.com/02.jpg',
+    { url: 'https://some-manga.com/01.jpg', x: 1200, y: 1800 },
+    { url: 'https://some-manga.com/02.jpg', x: 1200, y: 1800 },
     ...
   ]
 
