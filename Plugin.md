@@ -10,6 +10,8 @@ You can download the plugin files (.zip) and install them through Rulia app. Jus
 
 But every single plugin has its own design. Maybe you have to ask plugin authors for help.
 
+Check out [plugin list](https://github.com/RuliaReader/Rulia/tree/master/plugins) for installing plugins.
+
 # Building plugins
 
 ## Design
