@@ -1,6 +1,6 @@
 ## Background
 
-Rulia has dropped the support of the solid archives from 0.13.0.
+Rulia has dropped the support of the solid archives since 0.13.0.
 
 The solid archives are extremely slow and barely used for manga packing.
 
