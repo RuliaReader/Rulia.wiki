@@ -12,4 +12,8 @@ Solid archives are the type of archives that have to unpack all files completely
 
 ## How to solve it?
 
-Please repack your solid archives into regular archives. If you are going to repack them into `.rar` or `.7z` files, please check the options in your compress software to ensure that you are not going to build solid archives.
+Please repack your solid archives into regular archives. 
+
+You can pack your images into `.zip` files, which are never to be the solid archives.
+
+If you are going to pack them into `.rar` or `.7z` files, please check the options in your compress software to make sure that you are not going to build solid archives.
