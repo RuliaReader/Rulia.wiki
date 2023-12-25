@@ -1,4 +1,4 @@
-> This feature is available since 0.14.0 and currently it is only for premium version.
+> This feature has been available since version 0.14.0, but is currently only offered for early access to premium version.
 
 You can enable super-resolution to repair and enlarge small-size images:
 
