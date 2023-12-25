@@ -6,6 +6,7 @@
 
  - [AVIF support](https://github.com/RuliaReader/Rulia/wiki/AVIF-Support)
  - [Plugin system](https://github.com/RuliaReader/Rulia/wiki/Plugin-system)
+ - [Image super-resolution](https://github.com/RuliaReader/Rulia/wiki/Super%E2%80%90resolution-for-manga-images)
 
 ## Questions
 
