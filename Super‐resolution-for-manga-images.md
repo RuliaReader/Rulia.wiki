@@ -16,7 +16,7 @@ The technology powering this feature is [Real-ESRGAN](https://github.com/xinntao
 
 ## JPN
 
-> この機能は0.14版以降で利用可能となりますが、現在は完全版ユーザーのみが利用できます。
+> この機能は 0.14 版以降で利用可能となりますが、現在は完全版ユーザーのみが利用できます。
 
 超解像を使用して、画像を修正および拡大することができます：
 
@@ -28,7 +28,7 @@ The technology powering this feature is [Real-ESRGAN](https://github.com/xinntao
 
 ![toggle](https://github.com/RuliaReader/Rulia/assets/10321350/7979c48e-a3f3-4bab-afdc-fcb8adddb1ed)
 
-この機能に使用されている超解像技術は [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) です。機能は一定のハードウェアリソースを消費するため、合計ピクセル数（画像の幅 * 高さ）が1690000未満の画像のみが有効になります。また、性能を保証するためには独立したグラフィックカードが必要です。RTX3060以上だとより良い体験が得られると推測されます。
+この機能に使用されている超解像技術は [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) です。機能は一定のハードウェアリソースを消費するため、合計ピクセル数（画像の幅 * 高さ）が 1690000 未満の画像のみが有効になります。また、性能を保証するためには独立したグラフィックカードが必要です。RTX3060 以上だとより良い体験が得られると推測されます。
 
 ## CHS
 
@@ -56,10 +56,8 @@ The technology powering this feature is [Real-ESRGAN](https://github.com/xinntao
 
 ![after](https://github.com/RuliaReader/Rulia/assets/10321350/0731b802-2a15-4578-b347-fdb0a4d9e00e)
 
-您可以使用快捷鍵 `U` 或者這裡的菜單來開啟此功能：
+您可以使用熱鍵 `U` 或者這裡的菜單來開啟此功能：
 
 ![toggle](https://github.com/RuliaReader/Rulia/assets/10321350/7979c48e-a3f3-4bab-afdc-fcb8adddb1ed)
 
-本功能使用的超級解析技術是 [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)，請注意，因為功能需要消耗一定的硬件資源，只有總像素（圖片寬 * 高）小於 1690000 個的圖片才會生效；另外，您需要一張獨立顯卡來保證性能，推測 RTX3060 以上
-
-會有比較好的體驗。
+本功能使用的超級解析技術是 [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)，請注意，因為功能需要消耗一定的硬件資源，只有總像素（圖片寬 * 高）小於 1690000 個的圖片才會生效；另外，您需要一張獨立顯卡來保證性能，推測 RTX3060 以上會有比較好的體驗。
