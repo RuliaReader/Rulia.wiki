@@ -18,9 +18,9 @@ In the future, I may add the support for full local file access to overcome this
 
 1000 个.
 
-UWP 没有全盘访问权限，默认情况下只能访问用户通过文件选择器选择的文件和文件夹. UWP 通过将用户提供的文件存入到一个叫做 **Future access list** 的列表中来保证之后程序都可以访问到这个文件.
+UWP 没有全盘访问权限，默认情况下只能访问用户通过文件选择器选择的文件和文件夹. UWP 通过将用户提供的文件存入到一个叫做 **Future access list** 的列表中来保证程序之后可以访问到这些文件.
 
-微软将这个列表限制在了 1000，因此只能添加 1000 个目录，您可以读取[这里](https://learn.microsoft.com/zh-cn/uwp/api/windows.storage.accesscache.storageitemaccesslist?view=winrt-22621#remarks)的文档来获取详情.
+微软将这个列表的数量限制在了 1000，因此书架最大只能添加 1000 个目录，您可以读取[这里](https://learn.microsoft.com/zh-cn/uwp/api/windows.storage.accesscache.storageitemaccesslist?view=winrt-22621#remarks)的文档来查看详情.
 
 当前，您可以将您的一大坨文件夹放在同一个文件夹中当作子文件夹，然后将父文件夹添加到书架，或者干脆不要添加太多目录进去，看多少添多少.
 
