@@ -11,5 +11,6 @@
 
 ## Questions
 
+ - [Bookshelf FAQ](https://github.com/RuliaReader/Rulia/wiki/Bookshelf-FAQ)
  - [EPUB and Mobi support](https://github.com/RuliaReader/Rulia/wiki/EPUB-and-Mobi-support)
  - [Solid archives](https://github.com/RuliaReader/Rulia/wiki/Solid-archives)
