@@ -344,6 +344,7 @@ window.Rulia = {
 
       /**
        * Timeout for the request.
+       * This parameter is available from 0.15.0.
        */
       timeout?: number
     }) => Promise<string>
@@ -363,7 +364,8 @@ window.Rulia = {
 
     /**
      * This local storage API just acts exactly the same as the one in browser.
-     * Your data will be saved by Rulia.
+     * Your data will be saved by Rulia. 
+     * Available from 0.15.0.
      */
     localStorage: {
       getItem: (key: string) => string | undefined
@@ -373,6 +375,7 @@ window.Rulia = {
     /**
      * This session storage API just acts exactly the same as the one in browser.
      * Your data will be lost after user close the Rulia.
+     * Available from 0.15.0.
      */
     sessionStorage: {
       getItem: (key: string) => string | undefined
