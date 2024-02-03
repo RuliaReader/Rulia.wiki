@@ -341,6 +341,11 @@ window.Rulia = {
        * It has to match the payload that you send to server.
        */
       contentType?: string
+
+      /**
+       * Timeout for the request.
+       */
+      timeout?: number
     }) => Promise<string>
 
     /**
@@ -355,6 +360,24 @@ window.Rulia = {
      * User config fields are defined in the section "userConfig" in the package.json.
      */
     getUserConfig: () => Record<string, string>
+
+    /**
+     * This local storage API just acts exactly the same as the one in browser.
+     * Your data will be saved by Rulia.
+     */
+    localStorage: {
+      getItem: (key: string) => string | undefined
+      setItem: (key: string, value: string) => void
+    },
+
+    /**
+     * This session storage API just acts exactly the same as the one in browser.
+     * Your data will be lost after user close the Rulia.
+     */
+    sessionStorage: {
+      getItem: (key: string) => string | undefined
+      setItem: (key: string, value: string) => void
+    }
   }
 }
 ```
