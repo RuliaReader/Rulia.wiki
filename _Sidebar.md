@@ -14,3 +14,4 @@
  - [Bookshelf FAQ](https://github.com/RuliaReader/Rulia/wiki/Bookshelf-FAQ)
  - [EPUB and Mobi support](https://github.com/RuliaReader/Rulia/wiki/EPUB-and-Mobi-support)
  - [Solid archives](https://github.com/RuliaReader/Rulia/wiki/Solid-archives)
+ - [Specific a GPU for super resolution](https://github.com/RuliaReader/Rulia/wiki/Specific-a-GPU-for-super-resolution)
