@@ -21,7 +21,7 @@ This solution is best suited for intranet environments. In practice, the built-i
 
 #### 2. Using rclone
 
-[rclone](https://github.com/rclone/rclone) is a powerful tool that supports data transfer and synchronization and can map data from various sources as local directories.
+[rclone](https://github.com/rclone/rclone) is a powerful tool that not only supports data transfer and synchronization but also can map data from various sources to local directory.
 
 In addition to WebDav, rclone supports many other protocols such as SFTP, S3, SMB, and NFS. For public WebDav servers, it is recommended to use rclone for mapping. Its extensive configuration options allow for customization to different network environments for optimal transfer speeds.
 
