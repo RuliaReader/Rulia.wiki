@@ -85,8 +85,6 @@ rclone 除了支持 WebDav 之外，还支持例如 sftp、s3、smb、nfs 等众
 
 在 Windows 下使用 rclone 映射目录，需要安装 [WinFsp](https://winfsp.dev/)，安装完成后即可在 Windows 通过 rclone 映射目录.
 
-以下是以臺灣正體中文為準的翻譯：
-
 ## CHT
 
 ### Rulia 不再提供內建的 WebDav 支援
