@@ -4,7 +4,7 @@
 
 Rulia originally planned to develop built-in WebDav support but abandoned this plan for the following reasons:
 
-1. Many fundamental infrastructures in .NET do not support custom-built streams, such as handling compressed files. This means that even to access a single image file inside a compressed package, the entire stream would need to be read, making random access impossible and resulting in a poor user experience.
+1. Many fundamental infrastructures in .NET do not support custom-built streams, this means that even to access a single image file inside a compressed package, the entire stream would need to be read, making random access impossible and resulting in a poor user experience.
 2. On the Windows platform, there are already existing solutions for mapping WebDav to the file system. Since many of Rulia's functions are based on the file system, mapping WebDav as a disk allows these features to be used immediately without modification. A personal implementation would not likely outperform existing solutions.
 3. Some tools (e.g., rclone) support not only WebDav but also many other protocols such as SFTP, S3, etc., providing strong extensibility.
 4. Limited personal time.
@@ -62,7 +62,7 @@ Windows で rclone を使用してディレクトリをマッピングするに�
 
 Rulia 原本计划编写一个内置的 WebDav 支持，但因为以下原因放弃：
 
-1. .NET 中有不少基础设施无法使用自行构建的流，例如压缩包处理，这将导致就算是仅仅访问某个压缩包内图片文件，也必须完整读取整个流，因此无法做到随机访问，使用体验不佳.
+1. .NET 中有不少基础设施无法使用自行构建的流，这将导致就算是仅仅访问某个压缩包内图片文件，也必须完整读取整个流，因此无法做到随机访问，使用体验不佳.
 2. Windows 平台上已经有一些现成的 WebDav 到文件系统的方案，且 Rulia 的很多功能已经基于文件系统实现，将 WebDav 映射为磁盘的话这些功能不用修改立即可用，我个人重新实现一定不会比人家的更好.
 3. 一些工具（例如 rclone）除了支持 WebDav 外还支持很多其他协议，比如 sftp、s3 等，扩展性很强.
 4. 个人的时间不多.
@@ -93,7 +93,7 @@ rclone 除了支持 WebDav 之外，还支持例如 sftp、s3、smb、nfs 等众
 
 Rulia 原本計劃開發內建的 WebDav 支援，但因以下原因放棄此計劃：
 
-1. 在 .NET 中，有許多基礎設施無法支援自行構建的資料流，例如壓縮檔案處理。這導致即使只是要存取壓縮包內的單個圖片檔案，也必須完整讀取整個資料流，因此無法實現隨機存取，使用體驗不佳。
+1. 在 .NET 中，有許多基礎設施無法支援自行構建的資料流，這導致即使只是要存取壓縮包內的單個圖片檔案，也必須完整讀取整個資料流，因此無法實現隨機存取，使用體驗不佳。
 2. 在 Windows 平臺上，已經有一些現成的方案可以將 WebDav 映射為檔案系統。由於 Rulia 的許多功能已基於檔案系統實現，將 WebDav 映射為磁碟後，這些功能可以不經修改直接使用。我個人實現的方案無法超越現有的解決方案。
 3. 某些工具（如 rclone）不僅支援 WebDav，還支援 SFTP、S3 等多種協議，擴充性極強。
 4. 個人時間有限。
