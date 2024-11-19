@@ -27,8 +27,6 @@ In addition to WebDav, rclone supports many other protocols such as SFTP, S3, SM
 
 To use rclone to map directories in Windows, you need to install [WinFsp](https://winfsp.dev/). Once installed, rclone can be used to map directories in Windows.
 
-以下是日语版本的翻译：
-
 ## JPN
 
 ### Rulia は組み込みの WebDav サポートを提供しなくなりました
