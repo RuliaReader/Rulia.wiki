@@ -1,4 +1,6 @@
-# Background
+> This document only has an English version.
+
+## Background
 
 Some people suggest me to embed a plugin system in Rulia, which is like what Tachiyomi does.
 
@@ -6,7 +8,7 @@ Since all plugins for Tachiyomi are targetted for the Android devices and writte
 
 Plugin system was introduced in 0.11.0.
 
-# Using plugins
+## Using plugins
 
 You can download the plugin files (.zip) and install them through Rulia app. Just click few times and you are ready to go.
 
@@ -14,9 +16,9 @@ But every single plugin has its own design. Maybe you have to ask plugin authors
 
 Check out [plugin list](https://github.com/RuliaReader/Rulia/tree/master/plugins) for installing plugins.
 
-# Building plugins
+## Building plugins
 
-## Design
+### Design
 
 For the simplest complexity, I would like to make all plugins in pure JavaScript since many people have experience in. A plugin comes with the file structure:
 
@@ -28,7 +30,7 @@ my-plugin
   |- README.md                    # A readme document. It is not necessary.
 ```
 
-### package.json
+#### package.json
 
 `package.json` contains metadata for plugin:
 
@@ -61,7 +63,7 @@ my-plugin
 }
 ```
 
-### index.js
+#### index.js
 
 In `index.js`, there are four functions declared:
 
@@ -153,15 +155,15 @@ In the reading page, the function `getChapterImageList` will be invoked to get a
 
 After you finish your plugin, you need to pack all files into a zip and throw it into Rulia. Then there will be a new entry in Rulia for your plugin.
 
-### Icon
+#### Icon
 
 You can place a `icon.jpg/jfif/png/gif/webp` as the icon image.
 
-### README.md
+#### README.md
 
 You can make a readme file for users. It is not necessary, but it will be helpful if you provide it.
 
-### User Config
+#### User Config
 
 Sometime you need users to specify something for you, like "where is your server location", or "what's your account". To meet this needs, you can define some config fields in your plugin.
 
@@ -188,7 +190,7 @@ A new field called `userConfig` has been added, then the following things will h
     const serverUrl = userConfig['serverUrl']  // Now you have what you want.
     ```
 
-## Packing
+### Packing
 
 Just pack these files into a zip:
 
@@ -202,7 +204,7 @@ my-plugin.zip
 
 Then distribute the zip to users. Done.
 
-## Typings
+### Typings
 
 I would like to provide a npm package named `@rulia/types` for you to make the developing process easier. It provides the type definition of Rulia's built-in functions for the Rulia plugins. Most editors can recogonize it and give you hint when coding.
 
@@ -210,15 +212,15 @@ Check out this package [right here](https://github.com/RuliaReader/package.types
 
 > If you don't know what it is, just ignore it. Sorry for the inconvenience.
 
-## How Rulia identifies plugins
+### How Rulia identifies plugins
 
 Rulia identifies different plugins using the sha1 of the plugin file. Therefore, technically, the same version of a plugin can coexist as long as the sha1 of the zip file is different.
 
-## How about using tools like Webpack/Vite/TypeScript/... ?
+### How about using tools like Webpack/Vite/TypeScript/... ?
 
 It is totally okay to bring frontend toolchain to your plugin project. It is no matter how you organize your source code, just bundle them into a single `index.js` file.
 
-## Functions from Rulia
+### Functions from Rulia
 
 Several functions are injected into JS runtime and available for plugins:
 
