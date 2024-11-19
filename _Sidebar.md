@@ -14,4 +14,4 @@
  - [FAQ](https://github.com/RuliaReader/Rulia/wiki/FAQ)
  - [EPUB and Mobi support](https://github.com/RuliaReader/Rulia/wiki/EPUB-and-Mobi-support)
  - [Solid Archives](https://github.com/RuliaReader/Rulia/wiki/Solid-archives)
- - [Specific a GPU for super resolution](https://github.com/RuliaReader/Rulia/wiki/Specific-a-GPU-for-super-resolution)
+ - [Super Resolution](https://github.com/RuliaReader/Rulia/wiki/Specific-a-GPU-for-super-resolution)
