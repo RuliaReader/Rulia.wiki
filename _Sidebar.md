@@ -8,7 +8,8 @@
  - [WebP support](https://github.com/RuliaReader/Rulia/wiki/WebP-support)
  - [Image super-resolution](https://github.com/RuliaReader/Rulia/wiki/Super%E2%80%90resolution-for-manga-images)
  - [Plugin system](https://github.com/RuliaReader/Rulia/wiki/Plugin-system)
- - [Use WebDav (or something else)](https://github.com/RuliaReader/Rulia/wiki/Use-WebDav%EF%BC%88or-something-else%EF%BC%89)
+ - [Using Peripheral Devices for Page Turning](https://github.com/RuliaReader/Rulia/wiki/Using-Peripheral-Devices-for-Page-Turning)
+ - [Using WebDav (or something else)](https://github.com/RuliaReader/Rulia/wiki/Use-WebDav%EF%BC%88or-something-else%EF%BC%89)
 
 ## Questions
 
