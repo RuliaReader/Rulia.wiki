@@ -29,3 +29,7 @@ Rulia ドキュメントへようこそ。
 請使用右側的導航欄進行瀏覽。
 
 此文檔仍在建設中，我會盡快補充必要內容。
+
+---
+
+![image](https://github.com/user-attachments/assets/d8bea177-8030-4d8d-9bd4-0f29a14258ec)
