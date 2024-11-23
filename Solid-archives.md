@@ -22,8 +22,6 @@ You can pack your images into `.zip` files, which are never to be the solid arch
 
 If you are going to pack them into `.rar` or `.7z` files, please check the options in your compress software to make sure that you are not going to build solid archives.
 
-以下是根据现有内容编写的日语（JP）版本：
-
 ## JPN
 
 ### 背景
@@ -57,7 +55,7 @@ Rulia 在 0.13.0 后不再支持固实压缩包。
 
 ### 什么是固实压缩包
 
-固实压缩包是一种压缩方式，后一个文件需要依赖前一个文件的数据，因此访问任意一个文件都需要将这个文件之前的所有文件解压缩，因此不支持随机访问，速度很慢。
+固实压缩包是一种压缩方式，后一个文件需要依赖前一个文件的数据，因此访问任意一个文件都需要将这个文件之前的所有文件解压缩，不支持随机访问，速度很慢。
 
 > ZIP 都不是固实压缩包。
 
@@ -68,8 +66,6 @@ Rulia 在 0.13.0 后不再支持固实压缩包。
 您可以打包成 `.zip` 格式，此格式都不是固实压缩包。
 
 如果您准备打包成 `.rar` 或 `.7z`，请确认您在打包时没有勾选固实压缩包选项。
-
-以下是根据现有内容编写的 Zh-Hant 版本：
 
 ## CHT
 
