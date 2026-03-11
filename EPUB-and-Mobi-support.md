@@ -47,3 +47,29 @@ For the time being, I've chosen to retain all the "incorrect data blocks", and d
 私はいくつかの mobi ファイルに問題があることに気付きました。mobi のデコード段階で、データが正しいかどうかを確認する必要があります。誤ったデータが見つかった場合、理論的にはそのデータセグメントを完全に破棄する必要があります。しかし、そのようにすると、mobi ファイルの内容が不完全になることがわかりました。誤ったデータを保持した場合、結果は正しそうですが、原則としてそのようにするのは不適切です。
 
 現時点で、私は誤ったデータを保持する選択をしています。それは mobi ファイルの正常な読み取りに影響しないように見えるからです。しかし、mobi ファイルを読む際にまだいくつかの問題が発生する可能性があることをご理解ください。
+
+## About azw3
+
+### EN
+
+Rulia makes its best effort to support the Azw3 format. However, please note that Rulia only extracts and reads image resources contained in the Azw3 file. Other types of content, such as rich text, layout information, or multimedia elements, are not interpreted.
+
+Because Azw3 files may contain complex structures designed for Kindle devices, some files might not display correctly if the images cannot be extracted as expected.
+
+### CHS
+
+Rulia 已尽力支持 Azw3 格式。不过请您注意，Rulia 目前只会提取并读取 Azw3 文件中的图片资源，其他类型的数据（例如富文本、排版信息或多媒体内容）不会被解析。
+
+由于 Azw3 文件可能包含为 Kindle 设备设计的复杂结构，如果无法正确提取图片，某些文件可能无法正确显示。
+
+### CHT
+
+Rulia 已盡力支援 Azw3 格式。不過請您注意，Rulia 目前僅會提取並讀取 Azw3 檔案中的圖片資源，其他類型的資料（例如富文本、排版資訊或多媒體內容）將不會被解析。
+
+由於 Azw3 檔案可能包含為 Kindle 裝置設計的複雜結構，如果無法正確提取圖片，某些檔案可能無法正確顯示。
+
+### JPN
+
+Rulia は Azw3 形式のサポートに最善を尽くしています。ただし、Rulia は Azw3 ファイル内の画像リソースのみを抽出して読み取ります。リッチテキスト、レイアウト情報、マルチメディア要素など、その他の種類のデータは解釈されません。
+
+Azw3 ファイルは Kindle デバイス向けに設計された複雑な構造を持つ場合があるため、画像を正しく抽出できない場合、一部のファイルが正しく表示されない可能性があります。
