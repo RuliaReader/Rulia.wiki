@@ -2,6 +2,7 @@
 
  - [x] epub: Supported since 0.8.0.
  - [x] mobi: Supported since 0.9.0.
+ - [x] azw3: Supported since 0.25.0.
 
 ## About EPub
 
