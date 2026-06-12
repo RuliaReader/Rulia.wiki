@@ -10,6 +10,7 @@
  - [Plugin system](https://github.com/RuliaReader/Rulia/wiki/Plugin-system)
  - [Using Peripheral Devices for Page Turning](https://github.com/RuliaReader/Rulia/wiki/Using-Peripheral-Devices-for-Page-Turning)
  - [Using WebDav (or something else)](https://github.com/RuliaReader/Rulia/wiki/Use-WebDav%EF%BC%88or-something-else%EF%BC%89)
+ - [AI Translation](https://github.com/RuliaReader/Rulia/wiki/AI-Translation)
 
 ## Questions
 
