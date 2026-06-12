@@ -11,7 +11,7 @@ You can use AI models to translate manga. The basic workflow is as follows:
 ### Notes
 
  - You must use an LLM that supports the OpenAI v1 API.
- - Translation is not supported in Book Mode. Please use Page Mode or Infinite Scroll Mode instead.
+ - Translation is not supported in Book Mode. Please use Horizon mode or Infinite mode instead.
  - Rulia translates the current page, the two previous pages, and the two following pages, for a total of five pages.
  - Rulia caches previous translation results to reduce future requests.
 
