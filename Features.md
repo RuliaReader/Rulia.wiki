@@ -1,8 +1,8 @@
 ## Bookshelf
 
  - Setting up your boolshelf by adding file directories
- - Multiple bookshelf profiles
- - Multiple view modes shipped
+ - Multiple bookshelf profiles: useful when you want to setup different profiles for different genres
+ - Multiple view modes shipped: list, grid, cover
 
 ## Reading
 
