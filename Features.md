@@ -1,5 +1,3 @@
-# Features
-
 ## Bookshelf
 
  - Setting up your boolshelf by adding file directories
