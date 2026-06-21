@@ -4,6 +4,7 @@
 
 ## Guide
 
+ - [Features](https://github.com/RuliaReader/Rulia/wiki/Features)
  - [AVIF support](https://github.com/RuliaReader/Rulia/wiki/AVIF-Support)
  - [WebP support](https://github.com/RuliaReader/Rulia/wiki/WebP-support)
  - [Image super-resolution](https://github.com/RuliaReader/Rulia/wiki/Super%E2%80%90resolution-for-manga-images)
