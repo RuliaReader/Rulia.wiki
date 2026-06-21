@@ -1,3 +1,7 @@
+## Supported file types
+
+ - zip, cbz, rar, cbr, 7z, cb7, tar, epub, mobi, azw3
+
 ## Bookshelf
 
  - Setting up your boolshelf by adding file directories
@@ -44,3 +48,17 @@
 ## Plugins
 
  - Install and manage your plugins. Access other data sources directly in the app
+
+## Archive password manager
+
+ - Manage your archive passwords in setting page
+
+## Supported platforms
+
+ - Windows 10 / 11 x86, x64, arm, arm64
+ - XBox series X/S (It does support running on XBox since it is an UWP app)
+
+## Additional features for Surface devices
+
+ - You can use a Surface Pen to flip pages. Click for next page, double-click for prev page
+ - Surface Dials are also available. Long press to open the dial menu
